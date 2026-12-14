@@ -1,7 +1,8 @@
 {
 	"FileVersion": 3,
-	"Version": 1,
-	"VersionName": "2.6.1",
+	"Version": 2,
+	"VersionName": "2.7.0",
+	"EngineVersion": "5.9.0",
 	"FriendlyName": "UDPWrapper",
 	"Description": "Convenience UDP wrapper plugin.",
 	"Category": "Networking",
